@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Hobbies</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"> 
+</head>
+
+<body class="text-white min-h-screen flex flex-col items-center justify-center">
+
+  <section class="w-full max-w-6xl px-6 py-16 text-center">
+
+    <!-- Profile Image -->
+    <div class="profile mx-auto">
+      <img src="/IMG-20251104-WA0065.jpg" alt="Profile Picture">
+    </div>
+
+    <h1 class="text-5xl font-extrabold mb-12 tracking-wide text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-400 animate-pulse">
+      My Hobbies
+    </h1>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+
+      <!-- Hobby Cards -->
+      <div class="card group backdrop-blur-lg p-8 shadow-xl" onclick="toggleCard(this)">
+        <i class="fa-solid fa-paintbrush text-cyan-400 text-5xl mb-4"></i>
+        <h3 class="text-2xl font-semibold text-cyan-400">Web Designing</h3>
+        <div class="content">
+          <p>Creating beautiful, responsive web layouts that blend creativity and precision.</p>
+        </div>
+      </div>
+
+      <div class="card group backdrop-blur-lg p-8 shadow-xl" onclick="toggleCard(this)">
+        <i class="fa-solid fa-code text-blue-400 text-5xl mb-4"></i>
+        <h3 class="text-2xl font-semibold text-blue-400">Web Development</h3>
+        <div class="content">
+          <p>Building high-performance, scalable websites with modern tools and clean code.</p>
+        </div>
+      </div>
+
+      <div class="card group backdrop-blur-lg p-8 shadow-xl" onclick="toggleCard(this)">
+        <i class="fa-solid fa-pen-nib text-pink-400 text-5xl mb-4"></i>
+        <h3 class="text-2xl font-semibold text-pink-400">UI / UX Designing</h3>
+        <div class="content">
+          <p>Designing user-friendly interfaces that combine aesthetics with seamless usability.</p>
+        </div>
+      </div>
+
+      <div class="card group backdrop-blur-lg p-8 shadow-xl" onclick="toggleCard(this)">
+        <i class="fa-solid fa-lightbulb text-green-400 text-5xl mb-4"></i>
+        <h3 class="text-2xl font-semibold text-green-400">Learning New Tech</h3>
+        <div class="content">
+          <p>Always exploring new frameworks and web technologies to stay ahead in the field.</p>
+        </div>
+      </div>
+
+      <div class="card group backdrop-blur-lg p-8 shadow-xl" onclick="toggleCard(this)">
+        <i class="fa-solid fa-bug text-yellow-400 text-5xl mb-4"></i>
+        <h3 class="text-2xl font-semibold text-yellow-400">Coding & Debugging</h3>
+        <div class="content">
+          <p>Solving problems, writing efficient code, and fixing complex bugs logically.</p>
+        </div>
+      </div>
+
+      <div class="card group backdrop-blur-lg p-8 shadow-xl" onclick="toggleCard(this)">
+        <i class="fa-solid fa-baseball-bat-ball text-orange-400 text-5xl mb-4"></i>
+        <h3 class="text-2xl font-semibold text-orange-400">Playing Cricket</h3>
+        <div class="content">
+          <p>Staying active, improving focus, and enjoying teamwork through cricket.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <script>
+    function toggleCard(card) {
+      card.classList.toggle('active');
+    }
+  </script>
+
+</body>
+</html>
